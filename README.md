@@ -1,10 +1,10 @@
-🤖 AutoCandid - Le Bot de Recherche d'Alternance
+ AutoCandid - Le Bot de Recherche d'Alternance
 
 En pleine recherche d'alternance en Cybersécurité, Data et IA, je me suis vite heurté à un problème que beaucoup d'étudiants connaissent : la perte de temps. Aller tous les matins sur 10 sites carrières différents, scroller, postuler un à un, et essayer de suivre l'avancement sur un tableau Excel qui finit par prendre la poussière... C'est long et épuisant.
 
 Pour gagner du temps et optimiser mon organisation, j'ai décidé de coder mon propre bot : AutoCandid, un outil en Python qui automatise la veille et génère un tableau de bord web interactif.
 
-✨ Fonctionnalités
+ Fonctionnalités
 
 Scraping multi-sources : Récupère automatiquement les annonces sur France Travail, Adzuna, Welcome to the Jungle, HelloWork et Remotive.
 
@@ -14,7 +14,7 @@ Dashboard Interactif : Génère un tableau de bord local en HTML/CSS/JS permetta
 
 Détection des nouveautés : Compare les nouvelles recherches avec l'historique (fichier JSON) pour n'afficher que les offres inédites.
 
-🛠️ Technologies utilisées
+ Technologies utilisées
 
 Python : requests, selenium, json
 
@@ -22,11 +22,11 @@ Web : Génération dynamique de HTML, CSS (Grid/Variables), JavaScript Vanilla p
 
 Automatisation : Configuration de navigateurs pour contourner les protections.
 
-🚧 État du projet (V1)
+État du projet (V1)
 
 C'est une première version, et c'est ce qui est formateur ! Le bot a encore ses limites : il se fait parfois bloquer par les systèmes anti-bots de certains sites ou peine un peu sur des paginations complexes. Je l'améliore jour après jour. À terme, je compte intégrer ce script dans un guide complet pour aider d'autres étudiants à gagner du temps dans leurs recherches.
 
-🚀 Comment l'utiliser chez vous ?
+ Comment l'utiliser chez vous ?
 
 1. Prérequis et Clés API
 
@@ -71,4 +71,4 @@ py autocandid_github.py
 
 4. Suivre ses candidatures
 
-Une fois le script terminé, double-cliquez simplement sur le fichier mes_offres.html généré dans votre dossier pour ouvrir votre tableau de bord de suivi personnel ! 🎉
+Une fois le script terminé, double-cliquez simplement sur le fichier mes_offres.html généré dans votre dossier pour ouvrir votre tableau de bord de suivi personnel ! 
